@@ -8,19 +8,22 @@ export const MainSection = () => {
             <div className="space-y-6">
                 <h1 className="tex-4xl md:text-6xl font-bold">
                     <span className="text-secondary opacity-0 animate-fade-in">Hi ,I'm </span>
-                    <span className="text-primary opacity-0 animate-fade-in-delay-1"> OLA</span>
-                    <span className="text-secondary opacity-0 animate-fade-in-delay-2"> Developer</span>
+                    <span className="text-primary opacity-0 animate-fade-in-delay-1"> Manul</span>
+                    <span className="text-secondary opacity-0 animate-fade-in-delay-2"> Perera</span>
                 </h1>
 
                 <p className="text-lg md:text-xl text-muted-foreground text-secondary max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-                    I am Developer and I have experiences 4 years  I create website
-                    moderen I build interface that are both beautiful and functional .
+                    I’m a graphic designer, digital marketer, and web developer with 1+ year of experience crafting
+                    branding and social media campaigns that stand out. I build bright, modern visuals and engage
+                    audiences with strategy.
                 </p>
             </div>
-            <div className="pt-4 opacity-0 animate-fade-in-delay-4">
+            <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
 
-                <a href="#projects" className="px-6 py-2 rounded-full bg-primary text-primary-foreground 
-            font-medium transition-all duration-300 hover:shaow-[0_0_10px_rgba(139,93,246,0.5)] hover:scale-10s active:scale-95">View My Projects</a>
+                <a href="social-media-posts" className="px-6 py-2 rounded-full bg-primary text-primary-foreground 
+            font-medium transition-all duration-300 hover:shaow-[0_0_10px_rgba(139,93,246,0.5)] hover:scale-10s active:scale-95">View My Portfolio</a>
+
+            <a href="" className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300">Download CV</a>
             </div>
 
         </div>

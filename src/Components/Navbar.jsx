@@ -6,11 +6,11 @@ export const Navbar = () => {
     const [Scrolling, setScrolling] = useState(false);
     const [isOpenMenu, setIsOpenMenu] = useState(false);
     const navItem = [
-        { name: "Home", href: "#home" },
-        { name: "About", href: "#about" },
-        { name: "Projects", href: "#projects" },
-        { name: "Skills", href: "#skills" },
-        { name: "Contact", href: "#contact" },
+        { name: "Home", href: "/" },
+        { name: "About", href: "/#about" },
+        { name: "Projects", href: "social-media-posts" },
+        { name: "Skills", href: "/#skills" },
+        { name: "Contact", href: "/#contact" },
     ]
     useEffect(() => {
         const handleScroll = () => {
@@ -27,11 +27,9 @@ export const Navbar = () => {
         )}>
 
             <div className="container flex item-center justify-between">
-                <a className="text-xl font-bold  flex item-center" href="#home">
+                <a className="text-xl font-bold  flex item-center" href="/">
                     <span className="relative z-10">
-                        <span className="text-glow text-primary"> Personal </span> <span className="text-secondary">
-                            Portifolio
-                            </span> 
+                        <img style={{ width: "40px", height: "40px" }} src="/vite.svg" alt="logo" />
                     </span>
                 </a>
 

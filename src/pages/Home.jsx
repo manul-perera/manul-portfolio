@@ -7,6 +7,7 @@ import { Skills } from "@/Components/Skills"
 import { Project } from "@/Components/Project"
 import { Contact } from "@/Components/Contact"
 import { Footer } from "../Components/footer"
+import { Slider } from "../Components/Slider"
 
 export const Home = () => {
     return (
@@ -21,13 +22,13 @@ export const Home = () => {
             <main>
                 <MainSection />
                 <AboutSection />
-                <Skills />
+                <Slider />
                 <Project />
-                <Contact/>
+                <Contact />
             </main>
 
             {/* Footer */}
-            <Footer/>
+            <Footer />
         </div>
     )
 }

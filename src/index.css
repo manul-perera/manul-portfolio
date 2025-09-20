@@ -170,3 +170,21 @@
   padding: 0;
   text-align: center;
 }
+
+.slider-wrap {
+  min-height: 60vh;                 /* centers on the page */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.swiper_container {
+  width: 80%;          /* control slider box size */
+  height: min(70vh);
+}
+
+.slide {
+  display: flex;                    /* center the image inside the slide */
+  align-items: center;
+  justify-content: center;
+}

@@ -7,7 +7,7 @@ export const Contact = () => {
                 Get In <span className="text-primary">Touch</span>
             </h2>
             <p className="text-center text-secondary mb-12 max-w-2xl mx-auto">
-                Have a project or want to collaborate ? I'm always open to discussing new opportunities
+                Have a project or want to talk? I'm always open to discussing new opportunities
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                 <div className="space-y-8">
@@ -20,7 +20,7 @@ export const Contact = () => {
                             </div>
                             <div>
                                 <h4 className="font-medium">Email</h4>
-                                <a href="mailto:test@gmail.com" className="text-secondary hover:text-primary transition-colors">test@gmail.com</a>
+                                <a href="mailto:manulvinujith@gmail.com" className="text-secondary hover:text-primary transition-colors">manulvinujith@gmail.com</a>
                             </div>
 
                         </div>
@@ -32,7 +32,7 @@ export const Contact = () => {
                             </div>
                             <div>
                                 <h4 className="font-medium">Phone Number</h4>
-                                <a href="tel:+1234567890" className="text-secondary hover:text-primary transition-colors">+1(123) - 456 -7890</a>
+                                <a href="tel:+94717621537" className="text-secondary hover:text-primary transition-colors">+94 71 762 1537</a>
                             </div>
 
                         </div>
@@ -40,14 +40,8 @@ export const Contact = () => {
                       <div className="pt-8 text-white">
                         <h4 className="font-semibold mb-4">Contact with Me</h4>
                         <div className="flex space-x-4 justify-center">
-                            <a  href="#" target="_blank"> 
+                            <a  href="https://www.linkedin.com/in/manul-perera" target="_blank"> 
                                 <Linkedin/>
-                            </a>
-                            <a href="#" target="_blank">
-                                <Twitter/>
-                            </a>
-                            <a href="#" target="_blank">
-                                <Instagram/>
                             </a>
                         </div>
                         </div>      
@@ -59,17 +53,17 @@ export const Contact = () => {
                         <div>
                             <label htmlFor="name" className="block text-m font-medium mb-2">Your Name</label>
                             <input type="text" name="name" id="name" className="w-full px-4 py-3 rounded-md border border-input bg-background focuse:outline-hidden 
-                            focuse:ring-2 focus:ring-primary" required placeholder="OLa ....." />
+                            focuse:ring-2 focus:ring-primary" required placeholder="your name here" />
                         </div>
                         <div>
                             <label htmlFor="email" className="block text-m font-medium mb-2">Your Email</label>
                             <input type="text" name="email" id="email" className="w-full px-4 py-3 rounded-md border border-input bg-background focuse:outline-hidden 
-                            focuse:ring-2 focus:ring-primary" required placeholder="Test@example.com ....." />
+                            focuse:ring-2 focus:ring-primary" required placeholder="your email here" />
                         </div>
                         <div>
                             <label htmlFor="message" className="block text-m font-medium mb-2">Your Message</label>
                             <textarea type="text" name="message" id="message" className="w-full px-4 py-3 rounded-md border border-input bg-background focuse:outline-hidden 
-                            focuse:ring-2 focus:ring-primary resize-none" required placeholder="your message ....." />
+                            focuse:ring-2 focus:ring-primary resize-none" required placeholder="your message here" />
                         </div>
                         <button  type="submit" className="px-6 py-2 rounded-full bg-primary text-primary-foreground 
                             font-medium transition-all duration-300 hover:shaow-[0_0_10px_rgba(139,93,246,0.5)] hover:scale-10s active:scale-95"><Send size={16}/></button>

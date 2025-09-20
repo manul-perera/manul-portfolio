@@ -31,7 +31,7 @@ export const Project = () => {
     return <section id="projects" className="py-24 px-2 relative" >
         <div className="container mx-auto max-w-5xl">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center text-secondary">
-                Featured <span className="text-primary">Projects</span>
+                Featured <span className="text-primary">Portfolio</span>
             </h2>
             <p className="text-center text-secondary mb-12 max-w-2xl mx-auto">
                 There are some projects Each project was created with attention to detail and performance
